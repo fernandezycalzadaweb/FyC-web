@@ -14,9 +14,10 @@ export default function Seo({ title, description, path = '', schema }) {
 
   const orgSchema = {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
+    '@type': ['LocalBusiness', 'Florist'],
     '@id': `${BASE_URL}/#business`,
     name: 'Fernández y Calzada S.L.',
+    alternateName: ['Fernández y Calzada', 'Fernandezycalzada'],
     url: BASE_URL,
     telephone: '+34923182222',
     email: 'info@fernandezycalzada.com',
